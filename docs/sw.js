@@ -1,6 +1,6 @@
 // Service worker — network-first for the page, so updates appear on every refresh.
 // Bumped automatically by the generator on every regen.
-const VERSION = '20261218-133348';
+const VERSION = '20261219-125435';
 const CACHE = `bcg-${VERSION}`;
 
 self.addEventListener('install', e => {
