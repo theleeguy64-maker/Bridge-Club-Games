@@ -360,6 +360,9 @@ def render_html(endorsed_rows, to_play_rows, *, endorsed_count, to_play_count, b
   </tbody>
 </table>
 <footer>
+<strong>No Saturday-night games.</strong> A sweep of all 537 EBU clubs (Dec 2026) found no
+Saturday-evening RealBridge session anywhere — Saturday online bridge is afternoon, BBO, or
+other weekdays only.<br>
 Data as of {html.escape(data_as_of)} — newest session across all rows. Pairs/NGS from bridgewebs.com rolling 4-week window.<br>
 <span class="partial">(partial)</span> = fewer than 4 same-weekday sessions in the last 28 days, so the average is based on less data than usual.<br>
 <em>To be played</em> = meets the criteria and worth a try, but not yet played to a standard worth confirming.
