@@ -9,3 +9,6 @@ reports/
 data/
 .fresh-chat-context.md
 .auto-restart-fresh
+node_modules/
+logs/
+.handoff.md

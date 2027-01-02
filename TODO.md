@@ -28,3 +28,4 @@
 - [ ] Worldwide clubs (Saturday is genuinely thin worldwide)
 - [ ] Sat+Sun combined report
 - [ ] Auto-add new clubs by re-scanning EBU PDF
+- [ ] Service worker: add the `get-shell-version` self-report and inline offline page from `PWA.md` § Service Workers. `docs/sw.js` is CI-owned, so decide where the source edit lives first (lee align, 2027-01-02)
